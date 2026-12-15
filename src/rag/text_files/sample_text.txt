@@ -1,0 +1,1 @@
+What is RAG? RAG stands for Retrieval-Augmented Generation. It is a technique for generating text based on a given context. It is a type of machine learning that uses a model to generate text based on a given context.

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "math": {
+      "type": "stdio",
+      "command": "/Users/naman/.local/bin/uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/naman/Projects/langchain-py",
+        "src/mcp-demo/math-server.py"
+      ],
+      "env": {}
+    },
+    "weather": {
+      "type": "http",
+      "url": "http://localhost:8000/mcp"
+    }
+  }
+}

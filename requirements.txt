@@ -9,3 +9,6 @@ langchain_tavily
 
 mcp
 langchain-mcp-adapters
+
+pypdf
+pymupdf
