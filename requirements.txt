@@ -12,3 +12,7 @@ langchain-mcp-adapters
 
 pypdf
 pymupdf
+
+sentence-transformers
+faiss-cpu
+chromadb
