@@ -20,6 +20,7 @@ dependencies = [
     "langgraph>=1.2.25",
     "langsmith>=0.16.6",
     "mcp[cli]>=1.30.0",
+    "pageindex>=0.8.13",
     "pymupdf>=2.2",
     "pypdf>=7.4.0",
     "python-dotenv>=1.2.4",
